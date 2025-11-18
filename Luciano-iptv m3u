@@ -1,0 +1,64 @@
+#EXTM3U
+
+############################################
+# LISTA IPTV – Luciano IPTV
+# Servidor: canal-pro.xyz:8080
+############################################
+
+########## GENERALES ##########
+#EXTINF:-1 tvg-id="Latina" group-title="General",Latina
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/latina.m3u8
+
+#EXTINF:-1 tvg-id="AmericaTV" group-title="General",América TV
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/america.m3u8
+
+#EXTINF:-1 tvg-id="Panamericana" group-title="General",Panamericana TV
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/panamericana.m3u8
+
+#EXTINF:-1 tvg-id="ATV" group-title="General",ATV
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/atv.m3u8
+
+#EXTINF:-1 tvg-id="Willax" group-title="General",Willax TV
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/willax.m3u8
+
+########## NOTICIAS ##########
+#EXTINF:-1 tvg-id="CNN" group-title="Noticias",CNN
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/cnn.m3u8
+
+#EXTINF:-1 tvg-id="BBCWorld" group-title="Noticias",BBC World
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/bbc.m3u8
+
+#EXTINF:-1 tvg-id="DW" group-title="Noticias",DW Español
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/dw.m3u8
+
+########## DEPORTES ##########
+#EXTINF:-1 tvg-id="ESPN" group-title="Deportes",ESPN
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/espn.m3u8
+
+#EXTINF:-1 tvg-id="ESPN2" group-title="Deportes",ESPN 2
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/espn2.m3u8
+
+#EXTINF:-1 tvg-id="FoxSports" group-title="Deportes",Fox Sports
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/foxsports.m3u8
+
+#EXTINF:-1 tvg-id="DSports" group-title="Deportes",D Sports
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/dsports.m3u8
+
+########## HBO COMPLETO ##########
+#EXTINF:-1 tvg-id="HBO" group-title="HBO",HBO
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/hbo.m3u8
+
+#EXTINF:-1 tvg-id="HBO2" group-title="HBO",HBO 2
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/hbo2.m3u8
+
+#EXTINF:-1 tvg-id="HBOFamily" group-title="HBO",HBO Family
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/hbofamily.m3u8
+
+#EXTINF:-1 tvg-id="HBOPop" group-title="HBO",HBO Pop
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/hbopop.m3u8
+
+#EXTINF:-1 tvg-id="HBOPLUS" group-title="HBO",HBO Plus
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/hboplus.m3u8
+
+#EXTINF:-1 tvg-id="HBOSignature" group-title="HBO",HBO Signature
+http://canal-pro.xyz:8080/live/Luciano2025/jachy2025/hbosignature.m3u8
